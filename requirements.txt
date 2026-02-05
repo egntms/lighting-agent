@@ -1,0 +1,10 @@
+streamlit
+pydantic
+langchain
+langchain-openai
+langgraph
+playwright
+sentence-transformers
+pillow
+fastapi
+uvicorn
